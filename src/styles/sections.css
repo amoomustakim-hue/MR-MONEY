@@ -322,16 +322,19 @@
   .bio,
   .sign {
     grid-template-columns: 1fr;
-    padding: 16vh var(--gutter) 12vh;
+    padding: max(16vh, 160px) var(--gutter) 12vh;
   }
+  /* Clear the fixed name + MENU pill (they end ~95px from the top). */
   .bio__index,
-  .sound__index,
-  .fly__index {
+  .sound__index {
     left: var(--gutter);
-    top: 90px;
+    top: 116px;
   }
   .disco__head {
     padding-left: 0;
+  }
+  .disco__title {
+    font-size: 12.4vw;
   }
   .disco__covers {
     grid-template-columns: repeat(5, 40vw);
@@ -508,6 +511,10 @@
   .fly--live .fly__film {
     min-height: 0;
   }
+  .fly__index {
+    left: var(--gutter);
+    top: 116px;
+  }
   .fly__beats {
     font-size: 30px;
   }
@@ -646,15 +653,19 @@
 
 @media (max-width: 767px) {
   .orbit__index {
-    top: 90px;
+    top: 116px;
     left: var(--gutter);
   }
   .orbit__title {
-    top: 112px;
+    top: 138px;
     left: var(--gutter);
+    font-size: clamp(28px, 8.6vw, 40px);
+  }
+  .orbit__stage {
+    top: 55%;
   }
   .orbit__figure {
-    --fh: 66svh;
+    --fh: 62svh;
   }
   .orbit__cover {
     width: 34vw;
