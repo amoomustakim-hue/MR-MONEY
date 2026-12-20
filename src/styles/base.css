@@ -24,6 +24,7 @@
 
 html {
   background: var(--blue);
+  overflow-x: clip;
   -webkit-text-size-adjust: 100%;
 }
 html.is-locked,
